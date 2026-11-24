@@ -1,7 +1,7 @@
 ChangeLog
 =========
 
-8.4 (unreleased)
+8.4 (2026-11-24)
 ----------------
 
 - Only install wanted packages (bad apt.conf syntax).
