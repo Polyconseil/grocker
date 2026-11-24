@@ -12,8 +12,8 @@ debian_setup () {
 
     Acquire::Languages "none";
 
-    APT::Install-Recommends=false;
-    APT::Install-Suggests=false;
+    APT::Install-Recommends "false";
+    APT::Install-Suggests "false";
 EOF
 
 {% if repositories %}

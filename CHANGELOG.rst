@@ -4,7 +4,7 @@ ChangeLog
 8.4 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Only install wanted packages (bad apt.conf syntax).
 
 
 8.3 (2026-01-22)
